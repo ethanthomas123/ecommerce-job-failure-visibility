@@ -48,3 +48,7 @@ Quick start is above. For a real deployment, you'll also need what's below. Thes
 
 **Is there an SDK I should install first?**  
 No. `src/infrai_client.py` reaches `errors.capture` over plain HTTP. That's why the whole setup is `python3` plus one environment variable. For a job failure alerting example, that's the entire dependency story.
+
+## Further reading
+
+- [7 Node.js App Logging API Choices: Web SaaS Notification Failure Forensics](docs/7-node-js-app-logging-api-choices-web-saas-notifi-vuf8xe.md)
