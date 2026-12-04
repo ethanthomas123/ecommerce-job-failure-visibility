@@ -51,4 +51,5 @@ No. `src/infrai_client.py` reaches `errors.capture` over plain HTTP. That's why 
 
 ## Further reading
 
+- [Reconstructing Notification Failures — Choosing Tools for a Live Metrics Dashboard](docs/reconstructing-notification-failures-choosing-too-af3urv.md)
 - [7 Node.js App Logging API Choices: Web SaaS Notification Failure Forensics](docs/7-node-js-app-logging-api-choices-web-saas-notifi-vuf8xe.md)
